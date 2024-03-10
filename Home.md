@@ -1,4 +1,4 @@
 
 
-![Bild](pic/meisenkasten%201.jpg)
+![Bild](../pic/meisenkasten%201.jpg)
 
